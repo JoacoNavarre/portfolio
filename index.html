@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfolio personal de desarrollo web. Proyectos, habilidades y contacto."
+    />
+    <meta name="theme-color" content="#10110f" />
+    <title>Tu Nombre — Desarrollador/a web</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='12' fill='%23c9f27a'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-size='20' font-weight='700' fill='%2310110f'%3E%3C/text%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+    <header class="site-header">
+      <nav class="nav container" aria-label="Navegación principal">
+        <a class="brand" href="#inicio" aria-label="Tu Nombre, inicio">
+          <span class="brand-mark" aria-hidden="true">T</span>
+          <span>Tu Nombre<span class="brand-dot">.</span></span>
+        </a>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="nav-links"
+          aria-label="Abrir menú"
+        >
+          <span></span>
+          <span></span>
+        </button>
+        <div class="nav-links" id="nav-links">
+          <a href="#sobre-mi">Sobre mí</a>
+          <a href="#proyectos">Proyectos</a>
+          <a href="#contacto">Contacto</a>
+          <a class="nav-cta" href="mailto:hola@tudominio.com">Hablemos <span aria-hidden="true">↗</span></a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="contenido">
+      <section class="hero container" id="inicio" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> Disponible para nuevos proyectos</p>
+          <h1 id="hero-title">Hola, soy <span class="accent-text">Tu Nombre.</span><br />Creo experiencias<br class="desktop-break" /> digitales con intención.</h1>
+          <p class="hero-description">
+            Desarrollador/a web enfocado/a en crear productos digitales útiles,
+            accesibles y cuidados hasta el último detalle.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#proyectos">Explorar proyectos <span aria-hidden="true">↓</span></a>
+            <a class="text-link" href="mailto:hola@tudominio.com">Contactarme <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-meta">
+            <span>Basado/a en <strong>Tu ciudad, País</strong></span>
+            <span class="meta-divider" aria-hidden="true"></span>
+            <span>Trabajando en <strong>nuevas ideas</strong></span>
+          </div>
+        </div>
+        <div class="hero-art" aria-label="Ilustración decorativa de una ventana de código" role="img">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="code-card">
+            <div class="code-card-top">
+              <span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span>mi-enfoque.js</span>
+              <span class="code-card-menu" aria-hidden="true">···</span>
+            </div>
+            <div class="code-content" aria-hidden="true">
+              <p><span class="code-muted">01</span> <span class="code-purple">const</span> <span class="code-blue">idea</span> = {</p>
+              <p><span class="code-muted">02</span> &nbsp; propósito: <span class="code-green">'claro'</span>,</p>
+              <p><span class="code-muted">03</span> &nbsp; diseño: <span class="code-green">'humano'</span>,</p>
+              <p><span class="code-muted">04</span> &nbsp; código: <span class="code-green">'sólido'</span>,</p>
+              <p><span class="code-muted">05</span> };</p>
+              <p class="code-gap"><span class="code-muted">06</span></p>
+              <p><span class="code-muted">07</span> <span class="code-purple">return</span> <span class="code-blue">idea</span>.<span class="code-yellow">hacerRealidad</span>();<span class="cursor"></span></p>
+            </div>
+            <div class="code-card-footer"><span class="footer-check">✓</span> siempre aprendiendo</div>
+          </div>
+          <div class="floating-note note-top"><span class="note-icon">✳</span> Diseño + desarrollo</div>
+          <div class="floating-note note-bottom"><span class="note-icon note-icon-green">↗</span> Hecho con intención</div>
+          <div class="art-glow"></div>
+        </div>
+        <a class="scroll-cue" href="#sobre-mi"><span></span> Desliza para descubrir</a>
+      </section>
+
+      <section class="section about-section" id="sobre-mi" aria-labelledby="about-title">
+        <div class="container about-grid">
+          <div>
+            <p class="eyebrow">01 / Un poco sobre mí</p>
+            <h2 class="section-title" id="about-title">Tecnología que se siente <span class="accent-text">simple.</span></h2>
+          </div>
+          <div class="about-copy">
+            <p>
+              Me gusta convertir problemas complejos en experiencias claras.
+              Combino pensamiento de producto, sensibilidad visual y código
+              mantenible para crear cosas que realmente le sirven a la gente.
+            </p>
+            <p>
+              Disfruto colaborar, aprender en el camino y cuidar tanto el
+              resultado como el proceso. Siempre hay una forma de hacerlo un
+              poco mejor.
+            </p>
+            <div class="skills" aria-label="Tecnologías y herramientas">
+              <span>HTML &amp; CSS</span>
+              <span>JavaScript</span>
+              <span>React</span>
+              <span>TypeScript</span>
+              <span>Git</span>
+              <span>Figma</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section projects-section container" id="proyectos" aria-labelledby="projects-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">02 / Trabajo seleccionado</p>
+            <h2 class="section-title" id="projects-title">Proyectos que <span class="accent-text">cuentan.</span></h2>
+          </div>
+          <p class="section-intro">Una selección de ideas hechas realidad.<br />Cada detalle tiene un porqué.</p>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card project-card-large">
+            <div class="project-visual visual-dashboard">
+              <div class="dashboard-window">
+                <div class="mock-sidebar"><span class="mock-logo"></span><i></i><i></i><i></i><i></i></div>
+                <div class="mock-main">
+                  <div class="mock-heading"><span></span><i></i></div>
+                  <div class="mock-stats"><i></i><i></i><i></i></div>
+                  <div class="mock-chart"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+                </div>
+              </div>
+              <span class="project-number">01</span>
+            </div>
+            <div class="project-info">
+              <div>
+                <h3>Panel de analítica</h3>
+                <p>Una vista clara para tomar mejores decisiones.</p>
+              </div>
+              <div class="project-tags"><span>Producto</span><span>UI / UX</span><span>React</span></div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-visual visual-shop">
+              <div class="shop-window">
+                <div class="shop-nav"><span>ESTUDIO</span><span>COLECCIÓN&nbsp;&nbsp; ABOUT&nbsp;&nbsp; BAG (0)</span></div>
+                <div class="shop-hero">
+                  <span class="shop-kicker">OBJETOS PARA TODOS LOS DÍAS</span>
+                  <strong>Menos,<br />pero mejor.</strong>
+                  <span class="shop-circle" aria-hidden="true">↗</span>
+                  <span class="shop-shape" aria-hidden="true"></span>
+                </div>
+              </div>
+              <span class="project-number">02</span>
+            </div>
+            <div class="project-info">
+              <div>
+                <h3>Tienda de autor</h3>
+                <p>Una experiencia de compra simple y memorable.</p>
+              </div>
+              <div class="project-tags"><span>E-commerce</span><span>Diseño web</span></div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-visual visual-wellness">
+              <div class="phone-mock">
+                <div class="phone-notch"></div>
+                <span class="wellness-label">TU ESPACIO</span>
+                <strong>Un paso<br />a la vez.</strong>
+                <span class="wellness-sub">¿Cómo te sientes hoy?</span>
+                <div class="mood-row"><i>☼</i><i>☁</i><i>☾</i></div>
+                <span class="wellness-action">Continuar <b>→</b></span>
+              </div>
+              <span class="project-number">03</span>
+            </div>
+            <div class="project-info">
+              <div>
+                <h3>App de bienestar</h3>
+                <p>Pequeños hábitos para sentirse mejor cada día.</p>
+              </div>
+              <div class="project-tags"><span>Mobile</span><span>Prototipo</span></div>
+            </div>
+          </article>
+        </div>
+        <p class="projects-note">Estos proyectos son ejemplos de diseño para personalizar con tu propio trabajo.</p>
+      </section>
+
+      <section class="contact-section" id="contacto" aria-labelledby="contact-title">
+        <div class="container contact-inner">
+          <p class="eyebrow">03 / ¿Tienes una idea?</p>
+          <h2 id="contact-title">Hagamos algo<br /><span class="accent-text">que importe.</span></h2>
+          <p>Si tienes un proyecto en mente o simplemente quieres saludar, mi bandeja está abierta.</p>
+          <a class="button button-primary contact-button" href="mailto:hola@tudominio.com">hola@tudominio.com <span aria-hidden="true">↗</span></a>
+          <div class="contact-decoration" aria-hidden="true">✳</div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <a class="brand footer-brand" href="#inicio">
+          <span class="brand-mark" aria-hidden="true">T</span>
+          <span>Tu Nombre<span class="brand-dot">.</span></span>
+        </a>
+        <p>Diseñado y construido con intención.</p>
+        <div class="footer-links">
+          <a href="https://github.com/tu-usuario" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+          <a href="https://www.linkedin.com/in/tu-usuario" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+        </div>
+        <span class="copyright">© <span id="year">2026</span> Tu Nombre</span>
+      </div>
+    </footer>
+  </body>
+</html>
