@@ -24,13 +24,14 @@ python3 -m http.server 8000
 
 Luego visita <http://localhost:8000>.
 
-## Publicar en GitHub
+## Publicado en GitHub
 
-1. Crea un repositorio público vacío llamado `portfolio` en la cuenta `JoacoNavarre` (sin generar README ni `.gitignore`). El remoto `origin` apunta a ese repositorio.
-2. Desde esta carpeta, sube la rama `main`:
+Este repositorio está conectado a <https://github.com/JoacoNavarre/portfolio>. Para publicar cambios futuros:
 
    ```bash
-   git push -u origin main
+   git add .
+   git commit -m "Describir el cambio"
+   git push
    ```
 
-3. Para publicarlo con GitHub Pages, abre **Settings → Pages**, elige **Deploy from a branch**, selecciona `main` y la carpeta `/ (root)`, y guarda.
+Para habilitar GitHub Pages, abre **Settings → Pages**, elige **Deploy from a branch**, selecciona `main` y la carpeta `/ (root)`, y guarda.
