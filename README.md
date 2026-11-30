@@ -26,11 +26,10 @@ Luego visita <http://localhost:8000>.
 
 ## Publicar en GitHub
 
-1. Crea un repositorio público vacío llamado `my-portfolio` en la cuenta `publico` (sin generar README ni `.gitignore`).
-2. Desde esta carpeta, conecta el remoto y sube la rama `main`:
+1. Crea un repositorio público vacío llamado `portfolio` en la cuenta `JoacoNavarre` (sin generar README ni `.gitignore`). El remoto `origin` apunta a ese repositorio.
+2. Desde esta carpeta, sube la rama `main`:
 
    ```bash
-   git remote add origin https://github.com/publico/my-portfolio.git
    git push -u origin main
    ```
 
