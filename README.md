@@ -1,6 +1,6 @@
-# Portfolio personal
+# Portfolio
 
-Portfolio web estático, adaptable a dispositivos móviles y escrito en español. Está construido con HTML, CSS y JavaScript, sin dependencias ni proceso de compilación.
+Portfolio personal web estático, adaptable a dispositivos móviles y escrito en español. Está construido con HTML, CSS y JavaScript, sin dependencias ni proceso de compilación.
 
 ## Personalización
 
